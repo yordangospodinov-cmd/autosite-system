@@ -1,0 +1,12 @@
+version: "3.9"
+
+services:
+
+  nginx:
+    image: nginx:alpine
+    container_name: webserver
+    ports:
+      - "80:80"
+    volumes:
+      - ./sites:/usr/share/nginx/html:ro
+    restart: always

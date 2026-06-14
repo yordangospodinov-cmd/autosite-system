@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Performance on Autosite Linux Knowledge Base</title>
+    <link>http://localhost:1313/tags/performance/</link>
+    <description>Recent content in Performance on Autosite Linux Knowledge Base</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sun, 14 Jun 2026 12:39:41 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/performance/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Linux troubleshooting: slow system performance explained</title>
+      <link>http://localhost:1313/linux-troubleshooting-slow-system-performance-explained/</link>
+      <pubDate>Sun, 14 Jun 2026 12:39:41 +0000</pubDate>
+      <guid>http://localhost:1313/linux-troubleshooting-slow-system-performance-explained/</guid>
+      <description>Problem Overview The issue &amp;lsquo;slow system performance&amp;rsquo; is commonly encountered in Linux environments and can affect system stability and performance.&#xA;Root Cause Analysis This problem is usually related to the performance subsystem, misconfiguration, or resource limitations.&#xA;Step-by-Step Solution Step 1: Diagnose the issue Use system tools to identify the root cause.&#xA;Step 2: Apply the fix Execute relevant commands and configuration changes.&#xA;Step 3: Verify resolution Confirm that the issue is resolved and system is stable.</description>
+    </item>
+  </channel>
+</rss>

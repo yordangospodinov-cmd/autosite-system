@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Automation on Autosite Linux Knowledge Base</title>
+    <link>http://localhost:1313/tags/automation/</link>
+    <description>Recent content in Automation on Autosite Linux Knowledge Base</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sun, 14 Jun 2026 12:21:10 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/automation/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Fixing service not starting step by step in Linux systems</title>
+      <link>http://localhost:1313/fixing-service-not-starting-step-by-step-in-linux-systems/</link>
+      <pubDate>Sun, 14 Jun 2026 12:21:10 +0000</pubDate>
+      <guid>http://localhost:1313/fixing-service-not-starting-step-by-step-in-linux-systems/</guid>
+      <description>Problem description The issue &amp;ldquo;service not starting&amp;rdquo; is common in Linux systems.&#xA;Solution overview We will fix service not starting step by step.&#xA;Steps Diagnose the issue Apply fix Verify system Commands Example commands related to service not starting.</description>
+    </item>
+    <item>
+      <title>How to fix network not working on Linux</title>
+      <link>http://localhost:1313/how-to-fix-network-not-working-on-linux/</link>
+      <pubDate>Sun, 14 Jun 2026 12:20:40 +0000</pubDate>
+      <guid>http://localhost:1313/how-to-fix-network-not-working-on-linux/</guid>
+      <description>Problem description The issue &amp;ldquo;network not working&amp;rdquo; is common in Linux systems.&#xA;Solution overview We will fix network not working step by step.&#xA;Steps Diagnose the issue Apply fix Verify system Commands Example commands related to network not working.</description>
+    </item>
+    <item>
+      <title>How to fix high CPU usage on Linux</title>
+      <link>http://localhost:1313/how-to-fix-high-cpu-usage-on-linux/</link>
+      <pubDate>Sun, 14 Jun 2026 12:19:40 +0000</pubDate>
+      <guid>http://localhost:1313/how-to-fix-high-cpu-usage-on-linux/</guid>
+      <description>Problem description The issue &amp;ldquo;high CPU usage&amp;rdquo; is common in Linux systems.&#xA;Solution overview We will fix high CPU usage step by step.&#xA;Steps Diagnose the issue Apply fix Verify system Commands Example commands related to high CPU usage.</description>
+    </item>
+  </channel>
+</rss>

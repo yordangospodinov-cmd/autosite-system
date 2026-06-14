@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>{{ .Title }}</title>
+    <meta name="description" content="{{ .Params.description }}">
+</head>
+<body>
+
+<article>
+
+<h1>{{ .Title }}</h1>
+
+<p><small>{{ .Date }}</small></p>
+
+<div>
+{{ .Content }}
+</div>
+
+<hr>
+
+<h3>Related Articles</h3>
+<ul>
+{{ range .Site.RegularPages }}
+    <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+{{ end }}
+</ul>
+
+</article>
+
+</body>
+</html>

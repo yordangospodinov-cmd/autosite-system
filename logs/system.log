@@ -1,0 +1,70 @@
+[2026-06-14 14:26:21] [GENERATED] /home/henaro/autosite-system/sites/site1-linux-hugo/content/posts/network-not-working.md
+[2026-06-14 14:26:36] [AUTOPILOT] STARTED
+[2026-06-14 14:26:36] [CYCLE] 1 START
+[2026-06-14 14:26:36] [BATCH] generating for site1-linux (1/3)
+[2026-06-14 14:26:36] [GENERATED] /home/henaro/autosite-system/sites/site1-linux-hugo/content/posts/high-cpu.md
+[2026-06-14 14:26:38] [BATCH] generating for site3-pi (2/3)
+[2026-06-14 14:26:38] [GENERATED] /home/henaro/autosite-system/sites/site3-pi-hugo/content/posts/slow-performance.md
+[2026-06-14 14:26:40] [BATCH] generating for site1-linux (3/3)
+[2026-06-14 14:26:40] [GENERATED] /home/henaro/autosite-system/sites/site1-linux-hugo/content/posts/network-not-working.md
+[2026-06-14 14:26:42] [CYCLE] 1 END
+[2026-06-14 14:28:54] [GENERATED] /home/henaro/autosite-system/sites/site1-linux-hugo/content/posts/high-cpu.md
+[2026-06-14 14:28:54] [GENERATED] /home/henaro/autosite-system/sites/site1-linux-hugo/content/posts/high-cpu.md
+[2026-06-14 14:29:17] [AUTOPILOT] STARTED
+[2026-06-14 14:29:17] [CYCLE] 1 START
+[2026-06-14 14:29:17] [BATCH] generating for site1-linux (1/3)
+[2026-06-14 14:29:17] [GENERATED] /home/henaro/autosite-system/sites/site1-linux-hugo/content/posts/high-cpu.md
+[2026-06-14 14:29:19] [BATCH] generating for site2-docker (2/3)
+[2026-06-14 14:29:19] [GENERATED] /home/henaro/autosite-system/sites/site2-docker-hugo/content/posts/network-not-working.md
+[2026-06-14 14:29:21] [BATCH] generating for site3-pi (3/3)
+[2026-06-14 14:29:21] [GENERATED] /home/henaro/autosite-system/sites/site3-pi-hugo/content/posts/network-not-working.md
+[2026-06-14 14:29:23] [CYCLE] 1 END
+[2026-06-14 14:29:43] [CYCLE] 2 START
+[2026-06-14 14:29:43] [BATCH] generating for site2-docker (1/3)
+[2026-06-14 14:29:43] [SKIP DUPLICATE] /home/henaro/autosite-system/sites/site2-docker-hugo/content/posts/network-not-working.md
+[2026-06-14 14:29:45] [BATCH] generating for site1-linux (2/3)
+[2026-06-14 14:29:45] [GENERATED] /home/henaro/autosite-system/sites/site1-linux-hugo/content/posts/network-not-working.md
+[2026-06-14 14:29:47] [BATCH] generating for site2-docker (3/3)
+[2026-06-14 14:29:47] [SKIP DUPLICATE] /home/henaro/autosite-system/sites/site2-docker-hugo/content/posts/network-not-working.md
+[2026-06-14 14:29:49] [CYCLE] 2 END
+[2026-06-14 14:39:09] [GENERATED] /home/henaro/autosite-system/sites/site1-linux-hugo/content/posts/fix-slow-performance-on-linux-0912ad.md
+[2026-06-14 14:39:59] [AUTOPILOT] STARTED
+[2026-06-14 14:39:59] [CYCLE] 1 START
+[2026-06-14 14:39:59] [BATCH] generating for site3-pi (1/3)
+[2026-06-14 14:39:59] [GENERATED] /home/henaro/autosite-system/sites/site3-pi-hugo/content/posts/how-to-fix-high-cpu-on-linux-e7fc98.md
+[2026-06-14 14:40:01] [BATCH] generating for site1-linux (2/3)
+[2026-06-14 14:40:01] [SKIP] duplicate keyword in same run: fix high cpu linux
+[2026-06-14 14:40:03] [BATCH] generating for site1-linux (3/3)
+[2026-06-14 14:40:03] [GENERATED] /home/henaro/autosite-system/sites/site1-linux-hugo/content/posts/solve-slow-performance-on-linux-343646.md
+[2026-06-14 14:40:05] [CYCLE] 1 END
+[2026-06-14 14:58:36] [GENERATED] /home/henaro/autosite-system/sites/site1-linux-hugo/content/posts/linux-network-not-working-6cc7c2.md
+[2026-06-14 15:03:30] [GENERATED] /home/henaro/autosite-system/sites/site1-linux-hugo/content/posts/linux-slow-performance-8fad9c.md
+[2026-06-14 15:14:57] [GENERATED] /home/henaro/autosite-system/sites/site1-linux-hugo/content/posts/linux-slow-performance-8fad9c.md
+[2026-06-14 15:31:33] [AUTOPILOT] STARTED
+[2026-06-14 15:31:33] [CYCLE] 1 START
+[2026-06-14 15:31:33] [BATCH] generating for site1-linux (1/3)
+[2026-06-14 15:31:33] [GENERATED] /home/henaro/autosite-system/sites/site1-linux-hugo/content/posts/linux-network-not-working-6cc7c2.md
+[2026-06-14 15:31:35] [BATCH] generating for site1-linux (2/3)
+[2026-06-14 15:31:35] [GENERATED] /home/henaro/autosite-system/sites/site1-linux-hugo/content/posts/fix-high-cpu-linux-d266e0.md
+[2026-06-14 15:31:37] [BATCH] generating for site1-linux (3/3)
+[2026-06-14 15:31:37] [SKIP] duplicate keyword in run: fix high cpu linux
+[2026-06-14 15:31:39] [CYCLE] 1 END
+[2026-06-14 15:36:05] [AUTOPILOT] STARTED
+[2026-06-14 15:36:05] [CYCLE] 1 START
+[2026-06-14 15:36:05] [BATCH] generating for site1-linux (1/3)
+[2026-06-14 15:36:05] [SKIP DUPLICATE CONTENT] /home/henaro/autosite-system/sites/site1-linux-hugo/content/posts/linux-network-not-working-6cc7c2.md
+[2026-06-14 15:36:07] [BATCH] generating for site1-linux (2/3)
+[2026-06-14 15:36:07] [SKIP DUPLICATE CONTENT] /home/henaro/autosite-system/sites/site1-linux-hugo/content/posts/fix-high-cpu-linux-d266e0.md
+[2026-06-14 15:36:09] [BATCH] generating for site2-docker (3/3)
+[2026-06-14 15:36:09] [SKIP] duplicate keyword in run: linux network not working
+[2026-06-14 15:36:11] [CYCLE] 1 END
+[2026-06-14 15:51:04] [AUTOPILOT] STARTED
+[2026-06-14 15:51:04] [CYCLE] 1 START
+[2026-06-14 15:51:04] [BATCH] generating for site2-docker (1/3)
+[2026-06-14 15:51:04] [GENERATED] /home/henaro/autosite-system/sites/site2-docker-hugo/content/posts/fix-high-cpu-linux-d266e0.md
+[2026-06-14 15:51:06] [BATCH] generating for site1-linux (2/3)
+[2026-06-14 15:51:06] [SKIP DUPLICATE CONTENT] /home/henaro/autosite-system/sites/site1-linux-hugo/content/posts/linux-network-not-working-6cc7c2.md
+[2026-06-14 15:51:08] [BATCH] generating for site1-linux (3/3)
+[2026-06-14 15:51:08] [SKIP DUPLICATE CONTENT] /home/henaro/autosite-system/sites/site1-linux-hugo/content/posts/linux-slow-performance-8fad9c.md
+[2026-06-14 15:51:10] [CYCLE] 1 END
+[2026-06-14 16:10:38] [SKIP DUPLICATE CONTENT] /home/henaro/autosite-system/sites/site1-linux-hugo/content/posts/fix-high-cpu-linux-d266e0.md

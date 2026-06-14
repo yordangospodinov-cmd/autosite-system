@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tags</title>
+</head>
+<body>
+
+<h1>Tags</h1>
+
+<ul>
+{{ range .Data.Terms }}
+    <li>
+        <a href="{{ .Page.RelPermalink }}">
+            {{ .Page.Title }} ({{ .Count }})
+        </a>
+    </li>
+{{ end }}
+</ul>
+
+</body>
+</html>

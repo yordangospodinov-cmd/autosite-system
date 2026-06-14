@@ -1,0 +1,25 @@
+languageCode = 'en-us'
+
+
+theme = "autosite"
+baseURL = "http://localhost:1313/"
+title = "Autosite Linux Knowledge Base"
+
+[taxonomies]
+  tag = "tags"
+  category = "categories"
+
+enableRobotsTXT = true
+
+[sitemap]
+  changefreq = "daily"
+  priority = 0.8
+  filename = "sitemap.xml"
+
+[caches]
+  [caches.images]
+    dir = ":cacheDir/images"
+    maxAge = "168h"
+
+[permalinks]
+  posts = "/:slug/"
